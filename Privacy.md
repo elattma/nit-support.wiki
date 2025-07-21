@@ -3,13 +3,13 @@
 **Effective Date:** July 21, 2025  
 **Last Updated:** July 21, 2025
 
-## 1. Introduction
+## Introduction
 
 **nit** We are committed to protecting your privacy. This Privacy Policy explains how we collect, use, and protect your information when you use our mobile application.
 
 ---
 
-## 2. Information We Collect
+## Information We Collect
 
 We aim to collect as little personal information as possible.
 
@@ -24,7 +24,7 @@ We do **not** store your messages, GIFs, emojis, or prompt responses beyond what
 
 ---
 
-## 3. How We Use Your Information
+## How We Use Your Information
 
 Your data is used only to:
 
@@ -35,19 +35,19 @@ Your data is used only to:
 
 ---
 
-## 4. Sharing Your Information
+## Sharing Your Information
 
 We do **not** sell or rent your data. We may use trusted third-party services (e.g., analytics tools) that comply with data protection laws.
 
 ---
 
-## 5. Data Retention
+## Data Retention
 
 We retain your data only as long as your account is active or required to provide service. You may request deletion at any time.
 
 ---
 
-## 6. Your Rights
+## Your Rights
 
 You have the right to:
 
@@ -60,20 +60,19 @@ You have the right to:
 
 ---
 
-## 7. Children’s Privacy
+## Children’s Privacy
 
 This app is intended for users 13 and older. We do not knowingly collect data from children under 13.
 
 ---
 
-## 8. Changes to This Policy
+## Changes to This Policy
 
 We may update this policy from time to time. We will update the “Last Updated” date at the top of this page accordingly.
 
 ---
 
-## 9. Contact
+## Contact
 
 If you have any questions, email us:  
 📧 **[elattmadev@email.com]**
-
