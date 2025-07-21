@@ -1,8 +1,3 @@
----
-title: Privacy Policy
-layout: default
----
-
 # Privacy Policy
 
 **Effective Date:** July 21, 2025  
